@@ -142,14 +142,13 @@ def abrir_google_imagenes(busqueda, max_imgs=15, headless=True):
                         else:
                             download_image(src, sanitized_filename, download_dir="results_thumbnails")
                         
-                        page.keyboard.press("Escape")
                         time.sleep(1)
                     except Exception as e:
                         print(f"Error al procesar el diálogo de imagen para '{alt_text}': {e}")
                         # If dialog processing fails, just download the original thumbnail
                         download_image(src, sanitized_filename, download_dir="results_thumbnails")
 
-                    time.sleep(3)
+                    time.sleep(1)
                 except Exception as e:
                     print("No se pudo clickear:", e)
                     continue
@@ -161,8 +160,4 @@ def abrir_google_imagenes(busqueda, max_imgs=15, headless=True):
         browser.close()
 
 if __name__ == "__main__":
-    # Example usage:
-    # To run with a visible browser:
-    # abrir_google_imagenes("ana de armas", headless=False)
-    # To run in headless mode (default):
-    abrir_google_imagenes("ana de armas", headless=False)
+    abrir_google_imagenes("ibai", headless=False)

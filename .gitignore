@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*/venv/
+*/env/
+playwright_env/
+
+# Playwright
+node_modules/
+package-lock.json
+yarn.lock
+
+# OS generated files
+.DS_Store
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Downloaded results
+results_thumbnails/
+
+# IDE specific files
+.vscode/
